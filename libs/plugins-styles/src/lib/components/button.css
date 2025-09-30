@@ -1,0 +1,53 @@
+/* Button Base Styles */
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Work Sans', sans-serif;
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-s);
+  line-height: var(--font-line-height-l);
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.12s ease;
+  box-sizing: border-box;
+}
+
+/* Primary Button - Light Theme */
+[data-theme='light'] button[data-appearance='primary'] {
+  background-color: #31efb8;
+  color: #000000;
+  border-radius: 2px;
+  height: var(--spacing-40);
+  padding: 0 var(--spacing-8);
+  min-width: fit-content;
+}
+
+[data-theme='light'] button[data-appearance='primary']:hover {
+  background-color: #2dd6a2;
+  transform: translateY(-1px);
+}
+
+[data-theme='light'] button[data-appearance='primary']:active {
+  background-color: #29c497;
+  transform: translateY(0);
+}
+
+[data-theme='light'] button[data-appearance='primary']:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+[data-theme='light'] button[data-appearance='primary']:disabled {
+  background-color: var(--background-secondary);
+  color: var(--foreground-secondary);
+  cursor: not-allowed;
+  transform: none;
+}
+
+[data-theme='light'] button[data-appearance='primary']:disabled:hover {
+  background-color: var(--background-secondary);
+  transform: none;
+}
